@@ -1,0 +1,9 @@
+.git
+**/__pycache__
+**/*.pyc
+**/*.pyo
+deploy/artifacts
+deploy/.pytest_cache
+*.pdf
+*.docx
+*.ipynb

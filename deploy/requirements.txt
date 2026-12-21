@@ -1,0 +1,9 @@
+# Runtime dependencies for the segmentation service.
+fastapi==0.168.0
+uvicorn==0.40.0
+pydantic==2.13.4
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3

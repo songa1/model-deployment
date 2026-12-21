@@ -1,0 +1,166 @@
+{
+  "model_version": "1.0.0",
+  "created_at": "2026-12-14T09:15:24.387001+00:00",
+  "data_file": "/home/songa/Documents/CLASS/ML/CAT/notebooks/isoko_customers.csv",
+  "cleaning": {
+    "rows_raw": 305,
+    "rows_after_dedup": 300,
+    "duplicates_removed": 5
+  },
+  "k": 4,
+  "features": [
+    "Age",
+    "MonthlyIncome_RWF",
+    "VisitsPerMonth",
+    "AvgBasket_RWF",
+    "MoMoPayment_Percent",
+    "Distance_km",
+    "Membership_Months"
+  ],
+  "numeric_features": [
+    "Age",
+    "MonthlyIncome_RWF",
+    "VisitsPerMonth",
+    "AvgBasket_RWF",
+    "MoMoPayment_Percent",
+    "Distance_km",
+    "Membership_Months"
+  ],
+  "categorical_features": [],
+  "with_categoricals": false,
+  "random_state": 42,
+  "metrics": {
+    "silhouette": 0.5403222169819042,
+    "ari_vs_hierarchical": 1.0,
+    "inertia": 329.0870925828742,
+    "pca_explained_variance": [
+      0.45604013288321443,
+      0.4233850583253902,
+      0.0328845411884711,
+      0.030239322242822032,
+      0.02235479160143254,
+      0.02082213900933694,
+      0.014274014749332833
+    ],
+    "pca_components_for_80pct": 2,
+    "distance_to_centroid_p95": 1.7223000205404735,
+    "distance_to_centroid_mean": 0.9596747670461173
+  },
+  "cluster_sizes": {
+    "0": 63,
+    "1": 87,
+    "2": 60,
+    "3": 90
+  },
+  "segment_names": {
+    "0": "High-value loyalists",
+    "1": "Mid-income regulars",
+    "2": "Frequent low-spend",
+    "3": "Young new joiners"
+  },
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "name": "High-value loyalists",
+      "action": "Loyalty rewards, premium offers, and personal service to keep them.",
+      "Age": 45.84,
+      "MonthlyIncome_RWF": 939387.1,
+      "VisitsPerMonth": 5.17,
+      "AvgBasket_RWF": 52526.98,
+      "MoMoPayment_Percent": 68.81,
+      "Distance_km": 6.6,
+      "Membership_Months": 35.98,
+      "Size": 63
+    },
+    {
+      "cluster": 1,
+      "name": "Mid-income regulars",
+      "action": "Cross-sell and bundle promotions to grow basket size.",
+      "Age": 37.71,
+      "MonthlyIncome_RWF": 382512.2,
+      "VisitsPerMonth": 5.77,
+      "AvgBasket_RWF": 18670.11,
+      "MoMoPayment_Percent": 55.17,
+      "Distance_km": 3.65,
+      "Membership_Months": 28.76,
+      "Size": 87
+    },
+    {
+      "cluster": 2,
+      "name": "Frequent low-spend",
+      "action": "Volume discounts and basket-building deals (buy more, save more).",
+      "Age": 50.73,
+      "MonthlyIncome_RWF": 224661.02,
+      "VisitsPerMonth": 15.77,
+      "AvgBasket_RWF": 6176.67,
+      "MoMoPayment_Percent": 22.75,
+      "Distance_km": 1.0,
+      "Membership_Months": 51.65,
+      "Size": 60
+    },
+    {
+      "cluster": 3,
+      "name": "Young new joiners",
+      "action": "Mobile-money promos, delivery incentives, and onboarding offers.",
+      "Age": 23.08,
+      "MonthlyIncome_RWF": 116146.07,
+      "VisitsPerMonth": 4.02,
+      "AvgBasket_RWF": 4606.67,
+      "MoMoPayment_Percent": 79.58,
+      "Distance_km": 2.01,
+      "Membership_Months": 9.36,
+      "Size": 90
+    }
+  ],
+  "numeric_stats": {
+    "Age": {
+      "min": 19.0,
+      "max": 66.0,
+      "median": 39.0,
+      "mean": 37.68707482993197,
+      "std": 11.595391250238224
+    },
+    "MonthlyIncome_RWF": {
+      "min": 56000.0,
+      "max": 1357000.0,
+      "median": 285500.0,
+      "mean": 387671.23287671234,
+      "std": 316968.75758036727
+    },
+    "VisitsPerMonth": {
+      "min": 1.0,
+      "max": 20.0,
+      "median": 6.0,
+      "mean": 7.12,
+      "std": 4.663932532387948
+    },
+    "AvgBasket_RWF": {
+      "min": 1400.0,
+      "max": 72900.0,
+      "median": 8600.0,
+      "mean": 19062.333333333332,
+      "std": 19033.357066535118
+    },
+    "MoMoPayment_Percent": {
+      "min": 8.0,
+      "max": 99.0,
+      "median": 63.0,
+      "mean": 58.873333333333335,
+      "std": 22.031431082786145
+    },
+    "Distance_km": {
+      "min": 0.2,
+      "max": 9.8,
+      "median": 2.7,
+      "mean": 3.2433898305084745,
+      "std": 2.2269722625577684
+    },
+    "Membership_Months": {
+      "min": 1.0,
+      "max": 72.0,
+      "median": 29.0,
+      "mean": 29.033333333333335,
+      "std": 17.364875147518017
+    }
+  }
+}
